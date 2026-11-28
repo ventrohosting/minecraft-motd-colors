@@ -33,3 +33,7 @@ ESM works too: `import { toHtml } from 'minecraft-motd-colors'`. TypeScript type
 A browser version with live preview for MOTDs, hex colours and gradients is on [ventrohosting.com/tools/minecraft-farbcodes](https://ventrohosting.com/tools/minecraft-farbcodes) (German). Maintained by [VentroHosting](https://ventrohosting.com), game server hosting.
 
 MIT licence.
+
+## About
+
+[VentroHosting](https://ventrohosting.com) rents game servers (Minecraft, Valheim, Terraria and more) with a web control panel. The free tools behind this package are at [ventrohosting.com/tools](https://ventrohosting.com/tools).
