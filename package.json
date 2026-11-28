@@ -1,0 +1,18 @@
+{
+  "name": "minecraft-motd-colors",
+  "version": "1.0.0",
+  "description": "Parse Minecraft colour codes (§ and &, hex &#RRGGBB) and convert them to HTML, ANSI or plain text; build gradients. No dependencies.",
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./index.mjs", "require": "./index.js" } },
+  "files": ["index.js", "index.mjs", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["minecraft", "motd", "color-codes", "colour-codes", "formatting-codes", "hex-colors", "gradient", "server-list"],
+  "author": "VentroHosting <info@ventrohosting.com> (https://ventrohosting.com)",
+  "license": "MIT",
+  "homepage": "https://ventrohosting.com/tools/minecraft-farbcodes",
+  "repository": { "type": "git", "url": "git+https://github.com/ventrohosting/minecraft-motd-colors.git" },
+  "bugs": { "url": "https://github.com/ventrohosting/minecraft-motd-colors/issues" },
+  "engines": { "node": ">=14" }
+}
